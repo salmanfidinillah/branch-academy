@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 700" preserveAspectRatio="xMidYMax slice" fill="none">
+  <g stroke="#5eb1ff" stroke-opacity=".28" stroke-width="1">
+    <path d="M720 120 L-400 700"/>
+    <path d="M720 120 L-120 700"/>
+    <path d="M720 120 L180 700"/>
+    <path d="M720 120 L470 700"/>
+    <path d="M720 120 L720 700"/>
+    <path d="M720 120 L970 700"/>
+    <path d="M720 120 L1260 700"/>
+    <path d="M720 120 L1560 700"/>
+    <path d="M720 120 L1840 700"/>
+    <path d="M0 190 H1440"/>
+    <path d="M0 260 H1440"/>
+    <path d="M0 350 H1440"/>
+    <path d="M0 460 H1440"/>
+    <path d="M0 590 H1440"/>
+  </g>
+</svg>

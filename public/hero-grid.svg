@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 760" preserveAspectRatio="xMidYMid slice" fill="none">
+  <g stroke="#ffffff" stroke-opacity=".11" stroke-width="1">
+    <path d="M152 0 L146 760"/>
+    <path d="M330 0 L322 760"/>
+    <path d="M480 0 L476 760"/>
+    <path d="M618 0 L618 760"/>
+    <path d="M790 0 L792 760"/>
+    <path d="M954 0 L960 760"/>
+    <path d="M1092 0 L1102 760"/>
+    <path d="M1244 0 L1262 760"/>
+    <path d="M0 130 Q720 215 1440 125"/>
+    <path d="M0 300 Q720 370 1440 290"/>
+    <path d="M0 470 Q720 410 1440 485"/>
+    <path d="M0 640 Q720 590 1440 660"/>
+  </g>
+  <g stroke="#03ef62" stroke-opacity=".55" stroke-width="1.5" stroke-linecap="round">
+    <path d="M0 640 Q180 612 410 628"/>
+  </g>
+</svg>
