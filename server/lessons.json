@@ -1,0 +1,440 @@
+[
+  {
+    "id": "M01",
+    "course": "C01",
+    "title": "Apa Bedanya Git dan GitHub?",
+    "questions": [
+      {
+        "prompt": "Rani sudah membuat commit lokal saat koneksi internet putus. Apa yang menyimpan commit itu di laptop?",
+        "options": ["Git", "GitHub Issues", "Halaman profil GitHub."],
+        "correct": 0,
+        "explanation": "Git menyimpan riwayat lokal."
+      },
+      {
+        "prompt": "Tim perlu tempat untuk membahas usulan perbaikan. Apa yang paling sesuai?",
+        "options": ["Nama folder lokal", "Riwayat clipboard", "Pull request di GitHub."],
+        "correct": 2,
+        "explanation": "Pull request menyediakan ruang untuk melihat dan membahas perubahan yang diusulkan."
+      }
+    ],
+    "goal": "Repo simulasi menampilkan kartu **Riwayat versi** dan **Diskusi usulan perubahan**. Siswa memasangkan tiap kartu dengan Git atau GitHub.",
+    "hint": "pikirkan tempat commit dibuat dan tempat tim memberi komentar."
+  },
+  {
+    "id": "M02",
+    "course": "C01",
+    "title": "Mengenal Repository, File, dan README",
+    "questions": [
+      {
+        "prompt": "Di mana kamu sebaiknya mulai mencari tujuan proyek dan cara menjalankannya?",
+        "options": ["Foto pemilik repo", "`README.md`", "Nama branch."],
+        "correct": 1,
+        "explanation": "README memberi orientasi awal."
+      },
+      {
+        "prompt": "Kamu ingin membuat repo latihan yang punya halaman pengantar sejak awal. Apa yang dipilih?",
+        "options": [
+          "Tambahkan README saat membuat repo",
+          "Buka PR tanpa membuat repo",
+          "Ganti nama akun GitHub."
+        ],
+        "correct": 0,
+        "explanation": "README bisa ditambahkan saat membuat repo."
+      }
+    ],
+    "goal": "Buka `README.md` dan pilih perintah yang tertulis di bagian **Menjalankan proyek**.",
+    "hint": "buka tab Code, lalu cari bagian yang menjelaskan cara menjalankan proyek."
+  },
+  {
+    "id": "M03",
+    "course": "C01",
+    "title": "Menjelajahi Tab Code, Issues, dan Pull Requests",
+    "questions": [
+      {
+        "prompt": "Di tab mana kamu mencari laporan “Instruksi instalasi masih kosong”?",
+        "options": ["Code", "Pull Requests", "Issues."],
+        "correct": 2,
+        "explanation": "Issue berisi laporan atau tugas."
+      },
+      {
+        "prompt": "Di mana kamu mencari usulan perbaikan yang sudah diajukan?",
+        "options": ["Pull Requests", "Code", "Profil pengguna."],
+        "correct": 0,
+        "explanation": "Pull request adalah tempat usulan perubahan dan review."
+      }
+    ],
+    "goal": "Dari beranda repo, buka `README.md`, issue `#3`, lalu PR `#7`.",
+    "hint": "perhatikan fungsi tiap tab dan nomor pada issue atau PR."
+  },
+  {
+    "id": "M04",
+    "course": "C02",
+    "title": "Menyalin Repository ke Komputer dengan `git clone`",
+    "questions": [
+      {
+        "prompt": "Perintah apa yang menyalin repo yang sudah ada ke komputer?",
+        "options": ["`git log`", "`git clone`", "`git commit`."],
+        "correct": 1,
+        "explanation": "Clone membuat salinan lokal dari repo yang dipilih."
+      },
+      {
+        "prompt": "Apa fungsi `user.email` dalam konfigurasi Git?",
+        "options": [
+          "Membuka akses tulis ke semua repo",
+          "Mengganti kata sandi GitHub",
+          "Mengatur email yang dicatat pada commit baru."
+        ],
+        "correct": 2,
+        "explanation": "Email tersebut bagian dari identitas commit. Akses ke remote menggunakan autentikasi tersendiri."
+      }
+    ],
+    "goal": "Direktori latihan masih kosong dan kartu remote menyediakan URL simulasi. Gunakan `git clone` dengan URL itu.",
+    "hint": "ambil URL dari kartu repo yang ditugaskan."
+  },
+  {
+    "id": "M05",
+    "course": "C02",
+    "title": "Melihat Perubahan File dengan `git status` dan `git diff`",
+    "questions": [
+      {
+        "prompt": "Kamu ingin melihat daftar file yang berubah dan statusnya. Perintah apa yang dipilih?",
+        "options": ["`git status`", "`git clone`", "`git push`."],
+        "correct": 0,
+        "explanation": "Status merangkum keadaan repo."
+      },
+      {
+        "prompt": "Perintah apa yang memperlihatkan perubahan README yang sudah di-stage?",
+        "options": [
+          "`git log --oneline`",
+          "`git diff --cached -- README.md`",
+          "`git switch main`."
+        ],
+        "correct": 1,
+        "explanation": "Opsi `--cached` membandingkan staging area dengan commit terakhir."
+      }
+    ],
+    "goal": "README sudah dilacak dan berisi satu instruksi yang berubah. Jalankan `git status`, lalu tampilkan diff README.",
+    "hint": "lihat dulu nama file yang ditandai berubah, lalu gunakan nama itu pada perintah diff."
+  },
+  {
+    "id": "M06",
+    "course": "C02",
+    "title": "Memilih dan Menyimpan Perubahan dengan `git add` dan `git commit`",
+    "questions": [
+      {
+        "prompt": "Setelah `git add README.md`, di mana perubahan README disiapkan?",
+        "options": ["Di remote GitHub", "Di daftar Issues", "Di staging area."],
+        "correct": 2,
+        "explanation": "Staging area menentukan isi commit."
+      },
+      {
+        "prompt": "Dua file berubah dan commit hanya boleh berisi README. Aksi apa yang sesuai?",
+        "options": [
+          "Stage README saja, cek perubahan staged, lalu commit",
+          "Stage semua file, lalu commit",
+          "Push sebelum membuat commit."
+        ],
+        "correct": 0,
+        "explanation": "Menyebut nama file membatasi perubahan yang dipilih."
+      }
+    ],
+    "goal": "README dan `notes.txt` memiliki perubahan lokal, staging area kosong. Buat satu commit yang hanya memuat perbaikan README.",
+    "hint": "cek `git status` dan `git diff --cached` sebelum commit."
+  },
+  {
+    "id": "M07",
+    "course": "C02",
+    "title": "Membaca Riwayat Commit dengan `git log`",
+    "questions": [
+      {
+        "prompt": "Kamu ingin melihat ringkasan riwayat satu baris per commit. Perintah mana yang sesuai?",
+        "options": ["`git diff`", "`git log --oneline`", "`git add README.md`."],
+        "correct": 1,
+        "explanation": "`--oneline` merangkum setiap commit."
+      },
+      {
+        "prompt": "Di contoh, ID singkat mana yang berkaitan dengan perbaikan README?",
+        "options": ["`4de12c1`", "`main`", "`b18a2d4`."],
+        "correct": 2,
+        "explanation": "Pesan pada baris itu menjelaskan perubahan README."
+      }
+    ],
+    "goal": "Repo memiliki tiga commit. Buka riwayat dan pilih ID commit dengan pesan **Perbaiki instruksi README**.",
+    "hint": "cocokkan pesan, lalu baca ID di awal baris."
+  },
+  {
+    "id": "M08",
+    "course": "C03",
+    "title": "Mengenal Branch dan Peran `main`",
+    "questions": [
+      {
+        "prompt": "Di branch mana sebaiknya kamu menyiapkan perbaikan README untuk direview?",
+        "options": ["Branch kerja `fix/readme`", "Selalu di `main`", "Di luar repo."],
+        "correct": 0,
+        "explanation": "Branch kerja memisahkan usulan perubahan sampai siap digabung."
+      },
+      {
+        "prompt": "Kamu membuat commit baru di `fix/readme`. Penunjuk mana yang bergerak pada contoh?",
+        "options": ["Keduanya", "`fix/readme`", "`main`."],
+        "correct": 1,
+        "explanation": "Commit baru memajukan branch yang aktif."
+      }
+    ],
+    "goal": "Grafik menampilkan satu commit tambahan di `fix/readme`. Pilih posisi terakhir `main`, lalu posisi terakhir `fix/readme`.",
+    "hint": "cocokkan warna atau nama label dengan garis branch."
+  },
+  {
+    "id": "M09",
+    "course": "C03",
+    "title": "Membuat dan Berpindah Branch dengan `git switch`",
+    "questions": [
+      {
+        "prompt": "Perintah mana yang membuat dan langsung membuka branch `fix/readme`?",
+        "options": ["`git switch main`", "`git log --oneline`", "`git switch -c fix/readme`."],
+        "correct": 2,
+        "explanation": "Opsi `-c` membuat branch dan langsung mengaktifkannya."
+      },
+      {
+        "prompt": "Sebelum mengedit file, bagaimana mengecek branch aktif?",
+        "options": ["Lihat hasil `git status`", "Tutup editor", "Ganti pesan commit sebelumnya."],
+        "correct": 0,
+        "explanation": "Git status menyebutkan branch yang sedang dipakai."
+      }
+    ],
+    "goal": "Repo berada di `main` dan `fix/readme` belum dibuat. Buat branch kerja dan konfirmasi posisi aktif.",
+    "hint": "pakai perintah yang melakukan pembuatan dan perpindahan dalam satu langkah."
+  },
+  {
+    "id": "M10",
+    "course": "C03",
+    "title": "Memahami Repository Lokal dan Remote",
+    "questions": [
+      {
+        "prompt": "Kamu baru membuat commit lokal dan belum melakukan push. Di mana commit itu tersedia dalam skenario ini?",
+        "options": ["Otomatis di GitHub", "Di repo lokal", "Di tab Issues."],
+        "correct": 1,
+        "explanation": "Commit dibuat di repo lokal."
+      },
+      {
+        "prompt": "Apa fungsi label `origin/main` dalam repo lokal?",
+        "options": [
+          "Menunjukkan nama pengguna GitHub",
+          "Menyimpan file yang belum di-stage",
+          "Menunjukkan posisi branch remote yang terakhir diketahui Git."
+        ],
+        "correct": 2,
+        "explanation": "Referensi remote-tracking mencerminkan keadaan yang diketahui dari sinkronisasi."
+      }
+    ],
+    "goal": "Panel lokal memiliki commit `Perbaiki README`, panel server belum menampilkannya. Tandai commit itu sebagai **ada di lokal**, lalu tandai branch kerja sebagai **belum ada di remote**.",
+    "hint": "baca kedua panel secara terpisah."
+  },
+  {
+    "id": "M11",
+    "course": "C03",
+    "title": "Mengirim dan Mengambil Perubahan dengan `git push` dan `git pull`",
+    "questions": [
+      {
+        "prompt": "Kamu ingin menerbitkan branch kerja `fix/readme` untuk pertama kalinya. Pilih perintah yang sesuai.",
+        "options": ["`git pull --ff-only`", "`git push -u origin fix/readme`", "`git status`."],
+        "correct": 1,
+        "explanation": "Push mengirim branch dan `-u` mengatur upstream."
+      },
+      {
+        "prompt": "`main` lokal bersih dan hanya tertinggal satu commit. Setelah memastikan `main` aktif, apa langkah yang sesuai?",
+        "options": ["`git pull --ff-only`", "`git add README.md`", "Buat commit kosong."],
+        "correct": 0,
+        "explanation": "Pembaruan fast-forward cocok ketika branch lokal hanya tertinggal dan dapat dimajukan langsung."
+      }
+    ],
+    "goal": "Branch `fix/readme` punya satu commit lokal baru. `main` lokal tertinggal satu commit dan sudah mengikuti `origin/main`. Terbitkan branch kerja, lalu perbarui `main`.",
+    "hint": "cek branch aktif sebelum setiap tindakan."
+  },
+  {
+    "id": "M12",
+    "course": "C04",
+    "title": "Membaca Issue dan Memahami Tugas",
+    "questions": [
+      {
+        "prompt": "Apa hasil yang diminta issue `#12`?",
+        "options": [
+          "Tambah logo",
+          "Ganti nama repo",
+          "Tambahkan petunjuk instalasi dan menjalankan proyek."
+        ],
+        "correct": 2,
+        "explanation": "Issue menyebut dua instruksi yang perlu ditambahkan."
+      },
+      {
+        "prompt": "Kalau issue hanya bilang “tombol rusak” dan kamu belum bisa mengulang masalahnya, apa langkah yang paling membantu?",
+        "options": [
+          "Minta langkah untuk mengulang masalah di issue",
+          "Merge perubahan acak",
+          "Hapus tombol tanpa membahasnya."
+        ],
+        "correct": 0,
+        "explanation": "Langkah reproduksi membantu tim memeriksa masalah yang sama."
+      }
+    ],
+    "goal": "Buka issue `#12` dan susun checklist dari kartu tindakan yang tersedia.",
+    "hint": "cari kata kerja “pasang” dan “jalankan”."
+  },
+  {
+    "id": "M13",
+    "course": "C04",
+    "title": "Membuka Pull Request Pertamamu",
+    "questions": [
+      {
+        "prompt": "Untuk mengusulkan perubahan dari `fix/readme` ke `main`, pilihan mana yang tepat?",
+        "options": [
+          "Base `fix/readme`, compare `main`",
+          "Base `main`, compare `fix/readme`",
+          "Base dan compare sama-sama `main`."
+        ],
+        "correct": 1,
+        "explanation": "Base menerima perubahan dan compare membawanya."
+      },
+      {
+        "prompt": "Apa isi deskripsi PR yang membantu reviewer?",
+        "options": [
+          "Hanya emoji",
+          "Kata sandi akun GitHub",
+          "Ringkasan perubahan dan rujukan issue."
+        ],
+        "correct": 2,
+        "explanation": "Ringkasan dan rujukan membantu reviewer memahami tujuan perubahan."
+      }
+    ],
+    "goal": "Branch `fix/readme` sudah tersedia di remote. Buka PR untuk issue `#12`.",
+    "hint": "tanyakan pada diri sendiri branch mana yang akan menerima perbaikannya."
+  },
+  {
+    "id": "M14",
+    "course": "C04",
+    "title": "Membaca Diff dan Menanggapi Review",
+    "questions": [
+      {
+        "prompt": "Di mana kamu bisa membaca diff dari PR?",
+        "options": ["Files changed", "Issues", "Pengaturan profil."],
+        "correct": 0,
+        "explanation": "Files changed menampilkan perubahan pada PR."
+      },
+      {
+        "prompt": "Bagaimana memperbarui PR yang sudah terbuka?",
+        "options": [
+          "Buka PR baru untuk setiap edit",
+          "Commit dan push perbaikan ke branch sumber PR yang sama",
+          "Ganti nama repo."
+        ],
+        "correct": 1,
+        "explanation": "Push ke branch sumber memperbarui PR tersebut."
+      }
+    ],
+    "goal": "PR `#7` terbuka dan memiliki komentar tentang langkah instalasi. Perbaiki README, commit, push, dan tanggapi komentar.",
+    "hint": "cek nama branch sumber PR sebelum mengirim commit."
+  },
+  {
+    "id": "M15",
+    "course": "C04",
+    "title": "Merge Pull Request dan Cek Hasilnya di `main`",
+    "questions": [
+      {
+        "prompt": "Apa yang perlu dilakukan setelah merge untuk memastikan hasilnya?",
+        "options": ["Hanya lihat branch kerja", "Hapus README", "Buka `main` dan cek isi README."],
+        "correct": 2,
+        "explanation": "Yang diperiksa adalah isi branch tujuan setelah merge."
+      },
+      {
+        "prompt": "PR masih meminta satu review wajib. Apa langkah yang tepat?",
+        "options": [
+          "Tunggu atau minta review yang diperlukan",
+          "Push langsung ke `main` agar PR bisa dilewati",
+          "Hapus issue."
+        ],
+        "correct": 0,
+        "explanation": "Review wajib termasuk syarat yang perlu dipenuhi sebelum merge."
+      }
+    ],
+    "goal": "PR `#7` sudah disetujui dan siap digabung. Merge, buka `main`, lalu periksa README.",
+    "hint": "pastikan pemilih branch menampilkan `main` saat memeriksa file."
+  },
+  {
+    "id": "M16",
+    "course": "C05",
+    "title": "Lupa `git add` Sebelum Commit",
+    "questions": [
+      {
+        "prompt": "README berubah dan staging area kosong. Apa langkah berikutnya?",
+        "options": ["`git add README.md`", "`git push`", "`git clone`."],
+        "correct": 0,
+        "explanation": "Git add memilih perubahan untuk commit."
+      },
+      {
+        "prompt": "Apa cara mengecek perubahan yang akan masuk ke commit biasa?",
+        "options": [
+          "Buka profil GitHub",
+          "Jalankan `git log` saja",
+          "Jalankan `git diff --cached`."
+        ],
+        "correct": 2,
+        "explanation": "Diff staged memberi kesempatan memeriksa isi sebelum disimpan."
+      }
+    ],
+    "goal": "Repo punya perbaikan README yang belum di-stage dan riwayat terminal menunjukkan percobaan commit yang gagal. Pulihkan dengan memilih file yang benar dan membuat commit.",
+    "hint": "bedakan file berubah dari file yang siap di-commit."
+  },
+  {
+    "id": "M17",
+    "course": "C05",
+    "title": "Terlanjur Mengedit File di Branch yang Salah",
+    "questions": [
+      {
+        "prompt": "Perintah apa yang membantu memastikan kamu berada di branch yang salah?",
+        "options": ["`git push`", "`git status`", "`git clone`."],
+        "correct": 1,
+        "explanation": "Status memperlihatkan branch dan keadaan file."
+      },
+      {
+        "prompt": "Dalam skenario ini, apa tindakan yang tepat setelah memastikan edit belum di-commit?",
+        "options": [
+          "Buat dan pindah ke `fix/readme`, cek edit, lalu commit di sana",
+          "Hapus perubahan README",
+          "Commit ke `main` dan selesai."
+        ],
+        "correct": 0,
+        "explanation": "Branch kerja baru dari posisi saat ini memungkinkan edit yang sudah dibuat diteruskan pada skenario ini."
+      }
+    ],
+    "goal": "README berubah di `main` dan belum di-commit. Pindahkan pekerjaan ke branch baru dan simpan.",
+    "hint": "cek branch sebelum menjalankan commit."
+  },
+  {
+    "id": "M18",
+    "course": "C05",
+    "title": "Menyelesaikan Merge Conflict Sederhana",
+    "questions": [
+      {
+        "prompt": "Apa dasar memilih isi akhir saat terjadi konflik?",
+        "options": [
+          "Selalu ambil baris yang paling pendek",
+          "Selalu hapus dua versi",
+          "Tujuan tugas dan isi yang perlu dipertahankan."
+        ],
+        "correct": 2,
+        "explanation": "Git menandai bagian yang bertabrakan, sementara siswa menentukan isi yang memenuhi tugas."
+      },
+      {
+        "prompt": "Setelah memperbaiki isi file dan menghapus penanda konflik, apa langkah berikutnya pada latihan?",
+        "options": [
+          "Hapus branch",
+          "Stage file yang diperbaiki, lalu selesaikan merge dengan commit",
+          "Clone repo lain."
+        ],
+        "correct": 1,
+        "explanation": "Stage mencatat file telah diselesaikan dan commit menyelesaikan merge yang sedang berlangsung."
+      }
+    ],
+    "goal": "Merge sedang berlangsung dan README punya satu konflik jadwal. Pilih Sabtu sesuai issue, hapus penanda, stage, lalu commit.",
+    "hint": "baca issue, lalu cek `git status` sebelum dan sesudah menyelesaikan konflik."
+  }
+]
