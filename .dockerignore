@@ -1,0 +1,14 @@
+node_modules
+dist
+.local
+.git
+.env
+.env.*
+*.log
+env.yaml
+.cloudflare-secrets
+.cloudflare-build
+.cloudflare
+
+output
+docs

@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.cloudflare/
+.cloudflare-build/
+.cloudflare-secrets/
+.local/
+.cf/
+output/
+docs/archive/
+package-lock.json

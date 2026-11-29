@@ -1,0 +1,16 @@
+node_modules/
+dist/
+.local/
+.env
+.env.*
+!.env.example
+*.log
+env.yaml
+.cloudflare-build/
+.cloudflare-secrets/
+.dev.vars
+.cf/
+.cloudflare/
+
+# Artefak pratinjau dan hasil pemeriksaan lokal
+output/
