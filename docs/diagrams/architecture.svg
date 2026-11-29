@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 430" role="img" aria-labelledby="title desc">
+<title id="title">Arsitektur produksi Branch Academy</title><desc id="desc">Firebase mengautentikasi browser. Browser mengirim ID token ke Worker yang memvalidasi token dan mengakses Firestore.</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8" fill="#557080"/></marker></defs>
+<rect width="1120" height="430" rx="20" fill="#f7f7fc"/>
+<g font-family="Arial,sans-serif"><text x="40" y="55" font-size="27" font-weight="700" fill="#05192d">Arsitektur produksi</text>
+<rect x="40" y="100" width="300" height="105" rx="12" fill="#05192d"/><text x="60" y="140" font-size="21" font-weight="700" fill="white">Firebase Authentication</text><text x="60" y="175" font-size="16" fill="#c7d7e6">Google dan email terverifikasi</text>
+<path d="M190 205v68" stroke="#557080" stroke-width="2" marker-end="url(#arrow)"/><text x="205" y="245" font-size="15" fill="#345064">ID token</text>
+<rect x="40" y="280" width="300" height="110" rx="12" fill="#05192d"/><text x="60" y="320" font-size="21" font-weight="700" fill="white">Browser / React</text><text x="60" y="355" font-size="16" fill="#c7d7e6">Antarmuka dan sesi peserta</text>
+<path d="M344 335h36" stroke="#557080" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="390" y="280" width="330" height="110" rx="12" fill="#05192d"/><text x="410" y="320" font-size="21" font-weight="700" fill="white">Cloudflare Worker / API</text><text x="410" y="355" font-size="16" fill="#c7d7e6">Validasi token dan penilaian</text>
+<path d="M724 335h36" stroke="#557080" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="770" y="280" width="310" height="110" rx="12" fill="#05192d"/><text x="790" y="320" font-size="21" font-weight="700" fill="white">Firestore / Jakarta</text><text x="790" y="355" font-size="16" fill="#c7d7e6">Progres dan sertifikat</text>
+<text x="410" y="125" font-size="19" font-weight="700" fill="#05192d">Browser mengirim token ke API.</text><text x="410" y="158" font-size="17" fill="#345064">Akses database hanya melalui server.</text><text x="410" y="190" font-size="17" fill="#345064">Cloudflare juga menyajikan aset React.</text>
+</g></svg>
