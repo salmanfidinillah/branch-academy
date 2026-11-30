@@ -18,9 +18,43 @@ Karya untuk **Crack the Egg · Horizon** · Pembaruan proyek **29 November 2026*
 
 ## Tentang proyek
 
-Belajar version control lebih mudah ketika perubahan kode bisa dilihat langsung. Branch Academy menghubungkan materi singkat, kuis, terminal latihan, staging area, dan grafik commit dalam satu perjalanan belajar. Peserta berlatih sebelum mengerjakan kontribusi GitHub yang ditinjau reviewer.
+Branch Academy adalah platform pembelajaran interaktif untuk membantu pemula belajar Git dan GitHub dalam Bahasa Indonesia. Peserta tidak hanya membaca perintah, tetapi juga melihat dampaknya pada file, staging area, branch, dan riwayat commit melalui latihan di browser.
 
-Tujuannya: membantu pemula memahami riwayat perubahan, bekerja dengan branch, mengirim pull request, dan menyelesaikan konflik secara bertahap. Proyek ini merupakan platform pembelajaran independen.
+Proyek ini berangkat dari satu tantangan yang sering ditemui saat mulai belajar pengembangan perangkat lunak: Git cepat menjadi kebutuhan ketika bekerja dalam tim, tetapi konsep di balik perintahnya tidak selalu mudah dipahami dari tutorial yang hanya menampilkan daftar perintah. Istilah seperti *working directory*, *staging*, *commit*, *branch*, dan *merge* dapat terasa abstrak jika peserta belum melihat bagaimana perubahan berpindah dari satu tahap ke tahap berikutnya. Akibatnya, pemula bisa menghafal perintah tanpa memahami kondisi repository atau merasa takut membuat kesalahan.
+
+### Mengapa belajar Git dan GitHub itu penting?
+
+Git membantu pengembang mencatat perubahan, membandingkan versi, dan kembali ke riwayat sebelumnya. GitHub menambahkan ruang kolaborasi: tim dapat bekerja pada branch terpisah, membahas perubahan melalui *pull request*, memberi review, dan menggabungkan pekerjaan dengan lebih teratur. Memahami alur ini menjadi bekal penting untuk mengerjakan proyek bersama dan mulai berkontribusi pada repository.
+
+Karena itu, belajar Git bukan hanya soal mengingat sintaks. Peserta perlu memahami mengapa sebuah perubahan belum masuk ke commit, bagaimana branch menjaga pekerjaan tetap terpisah, dan apa yang perlu dilakukan ketika perubahan bertemu konflik. Pengalaman praktik yang aman dapat membantu menjembatani konsep tersebut sebelum peserta bekerja pada repository sungguhan.
+
+### Solusi yang ditawarkan
+
+Branch Academy menyusun proses belajar dari konsep menuju penerapan. Kurikulum berisi **18 materi dalam lima bab** dan **lima misi**. Setiap materi menggabungkan bacaan singkat, kuis dengan pembahasan, dan latihan praktik. Workspace menampilkan terminal latihan, file, staging area, serta grafik commit agar peserta dapat menghubungkan perintah dengan perubahan keadaan repository.
+
+Sesudah membangun dasar, peserta menghadapi skenario yang menyerupai kolaborasi di GitHub: memahami repository dan issue, membuat commit, mengirim branch, membuka pull request, menanggapi review, serta menyelesaikan konflik. Misi akhir memberi jalur untuk mengerjakan kontribusi pada repository yang ditugaskan dan mengirim bukti pull request untuk ditinjau manusia.
+
+### Untuk siapa?
+
+Platform ini ditujukan terutama bagi mahasiswa dan pemula yang baru mengenal Git, GitHub, atau alur kontribusi proyek bersama. Materi disusun bertahap agar peserta dapat memulai dari dasar, berlatih dengan panduan, lalu mencoba alur kerja yang lebih lengkap. Antarmuka responsif memungkinkan materi diakses melalui desktop maupun perangkat mobile.
+
+### Tujuan dan dampak yang diharapkan
+
+Tujuan Branch Academy adalah membuat alur version control lebih mudah dipahami melalui praktik yang terarah, serta membantu peserta membangun kepercayaan diri sebelum berkolaborasi pada proyek nyata. Peserta diharapkan dapat membaca riwayat perubahan, memilih file yang akan di-commit, bekerja pada branch, mengirim pull request, dan memahami langkah dasar saat terjadi konflik.
+
+Dampak tersebut merupakan tujuan desain produk, bukan klaim hasil penelitian atau pengukuran efektivitas belajar. Keberhasilan belajar tetap bergantung pada latihan peserta dan pengalaman mereka di luar platform.
+
+Branch Academy merupakan proyek pembelajaran independen. Sertifikatnya menyatakan penyelesaian program Branch Academy dan bukan sertifikasi resmi GitHub. Review kontribusi pada misi akhir dilakukan oleh reviewer manusia; aplikasi tidak menjamin pull request diterima oleh pemilik repository eksternal.
+
+### Cara belajar di Branch Academy
+
+1. **Pahami konsep** melalui materi singkat dengan contoh kontekstual.
+2. **Cek pemahaman** lewat kuis dan pembahasan jawaban.
+3. **Praktikkan perintah** di workspace dan amati perubahan pada file serta grafik commit.
+4. **Selesaikan misi** untuk mencoba alur repository dan kolaborasi secara bertahap.
+5. **Kirim kontribusi akhir** pada repository yang ditugaskan untuk ditinjau reviewer.
+
+Simulator Git dalam browser menggunakan model terbatas untuk keperluan belajar; simulator ini bukan implementasi Git lengkap dan tidak mengakses repository atau akun GitHub peserta. Runner PowerShell opsional menjalankan Git asli hanya pada lingkungan lokal yang dikonfigurasi pengembang. Fitur tersebut tidak tersedia di produksi.
 
 ## Fitur utama
 
@@ -203,3 +237,4 @@ branch-academy/
 **Salman Fidinillah** · [GitHub](https://github.com/salmanfidinillah) · [LinkedIn](https://www.linkedin.com/in/salman-fidinillah/)
 
 Disiapkan sebagai karya **Crack the Egg**, kompetisi pembuatan website responsif dalam konteks **Horizon**, dengan tema **“Case of the Unseen”**. [Poster dan konteks kompetisi](docs/competition.md). Identitas visual kompetisi ditampilkan sebagai konteks karya, bukan klaim kerja sama dengan penyedia teknologi. Kredit aset pihak ketiga tersedia di [panduan aset](docs/design.md).
+
