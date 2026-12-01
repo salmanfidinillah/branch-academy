@@ -8,6 +8,8 @@ Platform belajar Git dan GitHub berbahasa Indonesia. Baca konsep, uji pemahaman,
 
 [Website](https://branchacademy.web.id) · [Wireframe Figma](https://www.figma.com/design/HYOtKl3W7uxPhi0cGBBfnf?node-id=14-2) · [Dokumentasi](docs/README.md) · [Panduan lokal](docs/development.md)
 
+[![Build status](https://github.com/salmanfidinillah/branch-academy/actions/workflows/ci.yml/badge.svg)](https://github.com/salmanfidinillah/branch-academy/actions/workflows/ci.yml)
+
 **18 materi · 5 misi · 800 XP · Sertifikat terverifikasi**
 
 Karya untuk **Crack the Egg · Horizon** · Pembaruan proyek **29 November 2026**
